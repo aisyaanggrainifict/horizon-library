@@ -1,0 +1,5 @@
+<div class="form-grid">
+    <div class="field field-wide"><label for="nama_category">Nama kategori</label><input id="nama_category" name="nama_category" value="{{ old('nama_category', $category->nama_category ?? '') }}" required maxlength="255">@error('nama_category')<span class="field-error">{{ $message }}</span>@enderror</div>
+    <div class="field field-wide"><label for="deskripsi">Deskripsi</label><textarea id="deskripsi" name="deskripsi">{{ old('deskripsi', $category->deskripsi ?? '') }}</textarea>@error('deskripsi')<span class="field-error">{{ $message }}</span>@enderror</div>
+</div>
+<div class="form-actions"><a class="button button-light" href="{{ route('categories.index') }}">Batal</a><button class="button button-gold" type="submit">{{ isset($category) ? 'Simpan Perubahan' : 'Simpan Kategori' }}</button></div>
